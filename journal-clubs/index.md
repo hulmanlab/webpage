@@ -16,6 +16,32 @@ The MLCP journal club is a monthly, interdisciplinary journal club for anyone in
 **Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
 **Article:** Xie et al. *Generation of contrast-enhanced cardiac MRI from contrast-free scans: a multi-center, multi-manufacturer study*, European Radiology. [Link](https://doi.org/10.1007/s00330-026-12600-w) 
 
+**2027 Spring Programme**
+
+**Date, time:** Jan 25, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** Van Calster et al. *Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance*, The Lancet Digital Health. [Link](https://doi.org/10.1016/j.landig.2025.100916) 
+
+**Date, time:** Feb 22, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** TBA  
+
+**Date, time:** Mar 15, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** TBA  
+
+**Date, time:** Apr 26, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** TBA  
+
+**Date, time:** May 24, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** TBA  
+
+**Date, time:** Jun 14, 12.00 - 13.00  
+**Location:** Multirummet (A201-117), Steno Diabetes Center Aarhus  
+**Article:** TBA  
+
 Don't have access to a paper? Contact andaas@rm.dk  
 
 <br>
